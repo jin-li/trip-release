@@ -5,13 +5,14 @@
 
 # JinLi Travel
 
-**Your AI agent plans the trip. JinLi Travel keeps it.**
+**An AI agent plans the trip. JinLi Travel keeps it.**
 
 JinLi Travel is a private travel notebook at
-[trip.jinli.io](https://trip.jinli.io/). Tell your own AI agent where you
-want to go: it writes the whole trip into your notebook, with every day, a
-map, the budget, checklists and notes. You read it on any device, keep your
-tickets with it, and share it with friends. It is free to use.
+[trip.jinli.io](https://trip.jinli.io/). Tell your own AI agent, or the
+site's assistant, where you want to go: it writes the whole trip into your
+notebook, with every day, a map, the budget, checklists and notes. You read
+it on any device, keep your tickets with it, and share it with friends. It
+is free to use, by [invitation](#getting-an-account).
 
 This repository holds the releases of the **Android app**.
 
@@ -24,25 +25,42 @@ This repository holds the releases of the **Android app**.
 
 ![The JinLi Travel website: every journey starts with a page](images/landing-en.png)
 
+## Two ways to plan a trip
+
+- **With your own AI agent** (recommended). Paste one message into the agent
+  you already use and plan the trip together: it researches, asks, and
+  writes the trip straight into your library. It must be able to send web
+  requests, as Claude Code, Codex and Gemini CLI do: a plain chat cannot save
+  a trip. The [guide](https://trip.jinli.io/guide/) shows which agents work
+  and how to connect one.
+- **With the site's assistant** (experimental). No AI agent? Write a wish in
+  your own words, and the assistant writes the trip. When it is available it
+  usually takes several minutes, longer when others are waiting. It is a
+  small model on the site owner's own computer, not as capable as the
+  commercial AI agents, and it makes mistakes: check what it wrote.
+
+![Two ways to plan a trip: with your own AI agent, or with the site's assistant](images/two-ways-en.png)
+
 ## What you get
 
-- **Planned by your own AI agent.** Use the agent you already have, such as
-  Claude Code, Codex or Gemini CLI. Tell it where and when: it researches,
-  plans and writes the trip straight into your library.
 - **A private notebook.** Your library is not public: the site shows a trip
-  only to you and to the members you share it with.
+  only to you and to the members you share it with, unless you make a public
+  link for it.
 - **Everything on one page.** Each trip has its days and activities, a map
   of its places, the budget, checklists and notes.
 - **Tickets where you need them.** Keep boarding passes, bookings and entry
   tickets on the activity they belong to.
 - **Share with friends.** Share a trip with other members, read-only, and
   take it back whenever you like.
+- **A public link for anyone.** Make a link that opens without an account. It
+  shows a copy without your tickets, contacts, notes and checklists, and the
+  budget only if you choose. Update it or withdraw it at any time.
 - **With you on the road.** Save a trip with its tickets on your phone and
   it opens on a plane, or abroad without roaming.
 - **In your language.** English, 中文, Español, Deutsch, Italiano, Français,
   Română, Русский, 한국어, 日本語 and العربية.
-- **Free.** JinLi Travel costs nothing: you bring the AI agent you already
-  use.
+- **Free.** JinLi Travel costs nothing: bring the AI agent you already use, or
+  let the site's assistant write your trips.
 
 ![An example trip: the first day's plan beside the map of its places](images/trip-map-en.png)
 
@@ -80,9 +98,9 @@ how.
 
 ## Getting an account
 
-JinLi Travel is by invitation: there is no sign-up form. New members join
-through a link from someone who is already in. Know a member? Ask them for
-an invitation.
+JinLi Travel is not open for public registration: there is no sign-up form.
+Ask the site's owner or someone who is already a member for an invitation
+link.
 
 ---
 
