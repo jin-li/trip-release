@@ -73,6 +73,7 @@ needed.
 
 The app shows the website and adds what a browser cannot do well on a trip:
 
+- your trips on its first screen, with a card to plan a new one;
 - trips saved on the phone with their tickets, to open without a network;
 - a ticket viewer, and tickets shared into a trip from another app;
 - an optional lock with your fingerprint, face or screen lock;
